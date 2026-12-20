@@ -17,13 +17,26 @@ To implement **Encapsulation** in Python by defining a class `Rectangle` with **
 3. **Print Values**:
    - Display the private variables from within the class to demonstrate access.
 
+
 4. **Instantiate the Object**:
    - Create an object of the `Rectangle` class to trigger the constructor.
 
 ---
 
 ## 💻 Program
+```
+class Rectangle:
+    def __init__(self, length, breadth):
+        self.__length = length
+        self.__breadth = breadth
+        print("Length:", self.__length)
+        print("Breadth:", self.__breadth)
 
+rect = Rectangle(10, 5)
+```
 ## Output
+<img width="403" height="245" alt="image" src="https://github.com/user-attachments/assets/99fa43c2-5453-4382-a3d9-effd649c5f3f" />
+
 
 ## Result
+Successfully implemented Encapsulation in Python by defining a class Rectangle with private member variables __length and __breadth.
